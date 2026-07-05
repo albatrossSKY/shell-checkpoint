@@ -1,6 +1,5 @@
 # Checkpoint 🛡️
 
-[![CI](https://github.com/username/checkpoint/actions/workflows/ci.yml/badge.svg)](https://github.com/username/checkpoint/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python Version](https://img.shields.io/badge/python-3.9%20%7C%203.10%20%7C%203.11%20%7C%203.12-blue.svg)](https://www.python.org/)
 
